@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi App Full-Stack</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🚀 Mi Primera App Full-Stack</h1>
+    
+    <div class="card">
+      <h2>Estado del Servidor</h2>
+      <button onclick="checkHealth()">Verificar</button>
+      <p id="health-status"></p>
+    </div>
+
+    <div class="card">
+      <h2>Obtener Datos</h2>
+      <button onclick="getData()">Cargar Datos</button>
+      <pre id="data-display"></pre>
+    </div>
+
+    <div class="card">
+      <h2>Enviar Datos</h2>
+      <input type="text" id="name-input" placeholder="Tu nombre">
+      <button onclick="submitData()">Enviar</button>
+      <p id="submit-response"></p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
